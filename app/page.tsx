@@ -1,3 +1,5 @@
+import { MastodonLink } from "./MastodonLink";
+
 const publications = [
   {
     year: "2026",
@@ -291,6 +293,7 @@ export default function Home() {
                 <a className="text-action" href="mailto:m.gorsky@pm.me">
                   m.gorsky@pm.me
                 </a>
+                <MastodonLink />
                 <a
                   className="text-action"
                   href="/Maximilian-Gorsky-CV.pdf"
@@ -318,7 +321,7 @@ export default function Home() {
                   aria-hidden="true"
                 />
               </div>
-              <figcaption>Photo by Sang-il Oum</figcaption>
+              <figcaption>Photo by Sang-il Oum @ CANADAM 2025</figcaption>
             </figure>
             <p className="hero-index" aria-hidden="true">
               01 / PROFILE

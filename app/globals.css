@@ -770,6 +770,25 @@ footer p {
   margin: 0;
 }
 
+.mastodon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  margin: -6px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.mastodon-link:hover,
+.mastodon-link:focus-visible {
+  color: var(--accent-strong);
+}
+
+.mastodon-link svg {
+  flex: none;
+}
+
 .activities-hero,
 .activity-category {
   width: min(1200px, calc(100% - 48px));
@@ -816,14 +835,6 @@ footer p {
   position: sticky;
   top: 32px;
   align-self: start;
-}
-
-.activity-category-heading span {
-  display: block;
-  margin-bottom: 30px;
-  color: var(--accent-strong);
-  font-family: var(--serif);
-  font-size: 14px;
 }
 
 .activity-category-heading h2 {

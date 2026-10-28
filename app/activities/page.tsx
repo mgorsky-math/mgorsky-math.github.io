@@ -310,7 +310,6 @@ export default function ActivitiesPage() {
 
           <section className="activity-category">
             <div className="activity-category-heading">
-              <span>01</span>
               <h2>Talks</h2>
             </div>
             <div className="full-activity-list">
@@ -332,7 +331,6 @@ export default function ActivitiesPage() {
 
           <section className="activity-category">
             <div className="activity-category-heading">
-              <span>02</span>
               <h2>Research visits</h2>
             </div>
             <div className="full-activity-list compact-activity-list">
@@ -351,7 +349,6 @@ export default function ActivitiesPage() {
 
           <section className="activity-category">
             <div className="activity-category-heading">
-              <span>03</span>
               <h2>Workshops & conferences</h2>
             </div>
             <div className="full-activity-list compact-activity-list">
