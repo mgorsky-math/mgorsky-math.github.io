@@ -151,7 +151,7 @@ const coauthors: Array<{ name: string; href?: string; papers?: number }> = [
   { name: "Mujin Choi", href: "https://dimag.ibs.re.kr/home/mujin/" },
   {
     name: "Katie Clinch",
-    href: "https://smp.uq.edu.au/profile/17423/katie-clinch",
+    href: "https://about.uq.edu.au/experts/50276",
   },
   { name: "Sean Dewar", href: "https://www.seandewar.com/" },
   { name: "Niloufar Fuladi", href: "https://niloufarfuladi.github.io/" },
@@ -192,14 +192,17 @@ const coauthors: Array<{ name: string; href?: string; papers?: number }> = [
   },
   {
     name: "Clemens Kuske",
-    href: "https://de.linkedin.com/in/clemens-kuske-0544a2217",
+    href: "https://hpi.de/friedrich/people/clemens-kuske.html",
   },
   {
     name: "Caleb McFarland",
     href: "https://sites.google.com/view/caleb-mcfarland/",
     papers: 2,
   },
-  { name: "Atsuhiro Nakamoto", href: "https://researchmap.jp/nakamoto" },
+  {
+    name: "Atsuhiro Nakamoto",
+    href: "https://er-web.ynu.ac.jp/html/NAKAMOTO_Atsuhiro/en.html",
+  },
   {
     name: "Anthony Nixon",
     href: "https://www.lancaster.ac.uk/maths/people/anthony-nixon",
@@ -208,7 +211,7 @@ const coauthors: Array<{ name: string; href?: string; papers?: number }> = [
   { name: "Brigitte Servatius", href: "https://users.wpi.edu/~bservat/" },
   {
     name: "Michał Seweryn",
-    href: "https://tcs.uj.edu.pl/seweryn",
+    href: "https://matinf.uj.edu.pl/pracownicy/wizytowka?person_id=Michal_Seweryn",
     papers: 3,
   },
   { name: "Marek Sokołowski", href: "https://mnbvmar.github.io/" },
