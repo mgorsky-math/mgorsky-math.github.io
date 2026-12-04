@@ -228,35 +228,45 @@ p {
 }
 
 .hero-actions {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 28px;
+  display: grid;
+  gap: 17px;
   margin-top: 36px;
 }
 
-.primary-action {
-  display: inline-flex;
+.hero-contact-links,
+.hero-profile-links {
+  display: flex;
   align-items: center;
-  gap: 20px;
-  padding: 15px 19px;
-  color: #fff;
-  background: var(--accent-strong);
-  border: 1px solid var(--accent-strong);
-  border-radius: var(--radius);
-  font-size: 12px;
-  font-weight: 700;
+  flex-wrap: wrap;
 }
 
-.primary-action:hover {
-  color: var(--accent-ink);
-  background: var(--highlight);
+.hero-contact-links {
+  gap: 24px;
+  font-size: 14px;
+  font-weight: 650;
 }
 
-.text-action {
+.hero-contact-links > a:first-child {
+  border-bottom: 1px solid var(--accent);
+}
+
+.hero-profile-links {
+  gap: 12px 22px;
+  padding-top: 14px;
   color: var(--muted);
   font-size: 13px;
-  border-bottom: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+}
+
+.hero-profile-links a {
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+.hero-actions a:hover {
+  color: var(--accent-strong);
 }
 
 .hero-portrait {
@@ -301,16 +311,6 @@ p {
   font-size: 10px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-}
-
-.hero-index {
-  position: absolute;
-  right: -54px;
-  bottom: 170px;
-  color: var(--muted);
-  font-size: 9px;
-  letter-spacing: 0.18em;
-  transform: rotate(90deg);
 }
 
 .panorama-band {
@@ -1135,11 +1135,6 @@ footer p {
   .hero h1,
   .concept-fieldnotes .hero h1 {
     font-size: clamp(46px, 15vw, 68px);
-  }
-
-  .hero-actions {
-    align-items: flex-start;
-    flex-direction: column;
   }
 
   .research-section,

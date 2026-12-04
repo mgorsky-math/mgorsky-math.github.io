@@ -290,20 +290,19 @@ export default function Home() {
                 at TU Berlin.
               </p>
               <div className="hero-actions">
-                <a className="primary-action" href="#publications">
-                  View publications <Arrow />
-                </a>
-                <a className="text-action" href="mailto:m.gorsky@pm.me">
-                  m.gorsky@pm.me
-                </a>
-                <MastodonLink />
-                <a
-                  className="text-action"
-                  href="/Maximilian-Gorsky-CV.pdf"
-                  download
-                >
-                  Download CV (PDF)
-                </a>
+                <div className="hero-contact-links">
+                  <a href="mailto:m.gorsky@pm.me">m.gorsky@pm.me</a>
+                  <MastodonLink />
+                </div>
+                <div className="hero-profile-links">
+                  <a href="https://scholar.google.com/citations?user=5N042CkAAAAJ">
+                    Google Scholar
+                  </a>
+                  <a href="https://orcid.org/0009-0001-7816-7084">ORCID</a>
+                  <a href="/Maximilian-Gorsky-CV.pdf" download>
+                    Download CV (PDF)
+                  </a>
+                </div>
               </div>
             </div>
             <figure className="hero-portrait">
@@ -326,9 +325,6 @@ export default function Home() {
               </div>
               <figcaption>Photo by Sang-il Oum @ CANADAM 2025</figcaption>
             </figure>
-            <p className="hero-index" aria-hidden="true">
-              01 / PROFILE
-            </p>
           </section>
 
           <section className="research-section" id="research">

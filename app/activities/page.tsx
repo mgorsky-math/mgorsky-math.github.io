@@ -172,9 +172,28 @@ const talks = [
 
 const workshops = [
   {
+    date: "20–26 June 2027",
+    name: "11th Slovenian Conference on Graph Theory",
+    place: "Bled, Slovenia",
+    href: "https://sicgt.si/",
+  },
+  {
+    date: "14–18 June 2027",
+    name: "CanaDAM 2027",
+    place: "Kelowna, Canada",
+    href: "https://canadam.ca/2027/",
+  },
+  {
+    date: "21–26 February 2027",
+    name: "Pacific Rim Graph Theory Workshop 2027",
+    place: "Jeju, South Korea",
+    href: "https://indico.ibs.re.kr/event/1428/",
+  },
+  {
     date: "18–24 December 2026",
     name: "Second 2026 Barbados Graph Theory Workshop",
     place: "Holetown, Barbados",
+    href: "https://web.math.princeton.edu/~pds/barbados26a/index.html",
   },
   {
     date: "27 September–01 October 2026",
