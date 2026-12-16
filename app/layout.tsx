@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./designs/designs.css";
 
 export const metadata: Metadata = {
   title: "Maximilian Gorsky — Structural Graph Theory",

@@ -298,11 +298,11 @@ function Arrow() {
   return <span aria-hidden="true">↗</span>;
 }
 
-export default function Activities({ design }: { design?: Design }) {
-  const home = design ? `/designs/${design}` : "";
+export default function Activities({ design, preview = true }: { design?: Design; preview?: boolean }) {
+  const home = design && preview ? `/designs/${design}` : "";
   return (
     <div className={design ? `site design design-${design}` : "site concept-fieldnotes"}>
-      {design && <DesignBar design={design} activities />}
+      {design && preview && <DesignBar design={design} activities />}
       <div className="page-shell">
         <header className="site-header">
           <a className="brand" href={home || "/"} aria-label="Maximilian Gorsky, home">

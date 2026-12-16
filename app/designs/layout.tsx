@@ -1,5 +1,3 @@
-import "./designs.css";
-
 export const metadata = {
   title: "Design studies — Maximilian Gorsky",
   robots: { index: false, follow: false },

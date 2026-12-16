@@ -1,7 +1,12 @@
 # Maximilian Gorsky — academic website
 
-Working source for the Research Fieldnotes redesign of
+Working source for the Signal design of
 [mgorsky.com](https://mgorsky.com).
+
+Signal is used on the homepage and activities page. Alternative design studies
+remain at `/designs`. Reference commit `2240854` preserves the site before Signal
+became the default. The circuit backgrounds are retained in `public/images`;
+the local talk-reference PDFs have been removed from this project.
 
 ## Local preview
 

@@ -1,7 +1,9 @@
 # Website design studies
 
 Three complete, local alternatives share the existing profile and activities content.
-The default website retains its existing design.
+The default website now uses Signal, without the comparison toolbar. The public
+navigation uses `/` and `/activities`. Commit `2240854` preserves the earlier
+homepage and all design studies before Signal became the default.
 
 Open `outputs/design-previews/index.html` for the comparison gallery, or visit
 `/designs` when running the development server. Each design has a matching
