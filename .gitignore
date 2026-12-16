@@ -44,3 +44,4 @@ next-env.d.ts
 
 # Local source material used to prepare the public site
 /Resources/
+/TalkExamples/
