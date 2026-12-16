@@ -112,6 +112,14 @@ const preprints = [
   {
     year: "2026",
     title:
+      "A bounded degree counterexample to the Weak Coarse Menger Conjecture",
+    detail:
+      "with Marc Distel, Kevin Hendrey, Robert Hickingbotham, Florian Lehner, Raphael Steiner, Sebastian Wiederrecht, and Jung Hon Yip",
+    href: "https://arxiv.org/abs/2612.19404",
+  },
+  {
+    year: "2026",
+    title:
       "An Erdős–Pósa Theorem for Cycles and Faces of Distinct Lengths",
     detail:
       "with J. Pascal Gollin, Meike Hatzel, Kevin Hendrey, Tony Huynh, Caleb McFarland, Marek Sokołowski, Sebastian Wiederrecht, and Paul Wollan",
@@ -155,6 +163,10 @@ const coauthors: Array<{ name: string; href?: string; papers?: number }> = [
     href: "https://about.uq.edu.au/experts/50276",
   },
   { name: "Sean Dewar", href: "https://www.seandewar.com/" },
+  {
+    name: "Marc Distel",
+    href: "https://sites.google.com/view/marc-distel/home",
+  },
   { name: "Niloufar Fuladi", href: "https://niloufarfuladi.github.io/" },
   {
     name: "Jakub Gajarský",
@@ -165,7 +177,11 @@ const coauthors: Array<{ name: string; href?: string; papers?: number }> = [
   {
     name: "Kevin Hendrey",
     href: "https://sites.google.com/view/kevinhendrey",
-    papers: 2,
+    papers: 3,
+  },
+  {
+    name: "Robert Hickingbotham",
+    href: "https://www.roberthickingbotham.com/",
   },
   {
     name: "Tony Huynh",
@@ -196,6 +212,10 @@ const coauthors: Array<{ name: string; href?: string; papers?: number }> = [
     href: "https://hpi.de/friedrich/people/clemens-kuske.html",
   },
   {
+    name: "Florian Lehner",
+    href: "https://www.florian-lehner.net/",
+  },
+  {
     name: "Caleb McFarland",
     href: "https://sites.google.com/view/caleb-mcfarland/",
     papers: 2,
@@ -223,7 +243,7 @@ const coauthors: Array<{ name: string; href?: string; papers?: number }> = [
   {
     name: "Raphael Steiner",
     href: "https://sites.google.com/view/raphael-mario-steiner/",
-    papers: 2,
+    papers: 3,
   },
   {
     name: "Dimitrios Thilikos",
@@ -233,11 +253,15 @@ const coauthors: Array<{ name: string; href?: string; papers?: number }> = [
   {
     name: "Sebastian Wiederrecht",
     href: "https://www.wiederrecht.com/",
-    papers: 11,
+    papers: 12,
   },
   {
     name: "Paul Wollan",
     href: "http://www.dsi.uniroma1.it/~wollan",
+  },
+  {
+    name: "Jung Hon Yip",
+    href: "https://blogs.monash.edu/discretemaths/students/",
   },
 ];
 
